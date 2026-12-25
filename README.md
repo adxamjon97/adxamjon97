@@ -30,4 +30,4 @@ I write programs for 1C:Enterprise and for Rust developers, and I work on them i
 
 Questions and issues are welcome in Uzbek, Russian or English.
 
-<b>English</b> · <a href="README.ru.md">Русский</a> · <a href="README.uz.md">Oʻzbekcha</a>
+<b>English</b> · <a href="README.ru.md">Русский</a> · <a href="README.uz.md">Özbekça</a>

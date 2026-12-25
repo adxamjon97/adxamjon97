@@ -30,4 +30,4 @@
 
 Вопросы и сообщения об ошибках можно писать на узбекском, русском или английском.
 
-<a href="README.md">English</a> · <b>Русский</b> · <a href="README.uz.md">Oʻzbekcha</a>
+<a href="README.md">English</a> · <b>Русский</b> · <a href="README.uz.md">Özbekça</a>
