@@ -22,6 +22,10 @@
 <td width="72"><a href="https://github.com/adxamjon97/algo-skill"><img src="assets/algo-skill.svg" width="48" height="48" alt=""></a></td>
 <td><a href="https://github.com/adxamjon97/algo-skill"><b>algo-skill</b></a><br>Claude’ga algoritmni oʻlchov asosida tanlash va tekshirishni oʻrgatadi; oʻlchov laboratoriyasi ham ichida.</td>
 </tr>
+<tr>
+<td width="72"><a href="https://github.com/adxamjon97/ui-catalog"><img src="assets/ui-catalog.svg" width="48" height="48" alt=""></a></td>
+<td><a href="https://github.com/adxamjon97/ui-catalog"><b>UI Catalog</b></a><br>Rust va egui dasturlari uchun oʻn ikkita tayyor interfeys uslubi, har biri qorongʻi va yorugʻ koʻrinishda.</td>
+</tr>
 </table>
 
 Savol va xatolar haqida oʻzbekcha, ruscha yoki inglizcha yozishingiz mumkin.

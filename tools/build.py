@@ -8,13 +8,13 @@ from concurrent.futures import ThreadPoolExecutor
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 PROJECTS = ROOT.parent
 CHROME = shutil.which("chromium") or shutil.which("google-chrome-stable")
-AMBER, TEAL, VIOLET, BLUE = "#e39a1f", "#1fb8a6", "#8b5cf6", "#4f7cff"
+AMBER, TEAL, VIOLET, BLUE, PINK = "#e39a1f", "#1fb8a6", "#8b5cf6", "#4f7cff", "#ec4899"
 FONT = "font-family:'Red Hat Display',sans-serif"
 MONO = "font-family:'Red Hat Mono',monospace"
 
 
 def uri(p):
-    kind = "svg+xml" if p.suffix == ".svg" else "png"
+    kind = "svg+xml" if p.suffix == ".svg" else p.suffix[1:]
     return f"data:image/{kind};base64," + base64.b64encode(p.read_bytes()).decode()
 
 
@@ -90,6 +90,8 @@ CARDS = {
                    lambda: bars([("Matrix multiplication, f32", 100), ("tanh in a loop", 59), ("Linear recurrence, k = 1024", 49), ("Search in a sorted array, up to", 24)], BLUE)),
     "1studio": ("1Studio", "One program for 1C work: bases, releases, converter, code checks", "1Studio/assets/icon.svg", TEAL,
                 lambda: shot("1Studio/docs/img/editor/02-module.png", 620, "-250px -88px", "1440px")),
+    "ui-catalog": ("UI Catalog", "Twelve interface styles for egui apps, dark and light", "ui-catalog/assets/icon.svg", PINK,
+                   lambda: shot("ui-catalog/docs/media/liquid_glass-dark.webp", 620, "0 0", "cover")),
 }
 
 

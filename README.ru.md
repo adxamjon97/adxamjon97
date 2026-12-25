@@ -22,6 +22,10 @@
 <td width="72"><a href="https://github.com/adxamjon97/algo-skill"><img src="assets/algo-skill.svg" width="48" height="48" alt=""></a></td>
 <td><a href="https://github.com/adxamjon97/algo-skill"><b>algo-skill</b></a><br>Учит Claude выбирать и проверять алгоритмы по замерам; внутри и сама лаборатория замеров.</td>
 </tr>
+<tr>
+<td width="72"><a href="https://github.com/adxamjon97/ui-catalog"><img src="assets/ui-catalog.svg" width="48" height="48" alt=""></a></td>
+<td><a href="https://github.com/adxamjon97/ui-catalog"><b>UI Catalog</b></a><br>Двенадцать готовых стилей интерфейса для программ на Rust и egui, каждый в тёмном и светлом виде.</td>
+</tr>
 </table>
 
 Вопросы и сообщения об ошибках можно писать на узбекском, русском или английском.
